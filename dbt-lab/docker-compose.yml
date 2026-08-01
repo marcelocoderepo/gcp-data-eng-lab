@@ -1,0 +1,13 @@
+services:
+  dbt:
+    image: ghcr.io/dbt-labs/dbt-bigquery:1.8.latest
+    container_name: dbt-bigquery-lab
+    working_dir: /usr/app
+    volumes:
+      - ./meu_projeto:/usr/app
+      - ./profiles.yml:/root/.dbt/profiles.yml:ro
+      - ./service-account.json:/root/.dbt/service-account.json:ro
+    environment:
+      - DBT_PROFILES_DIR=/root/.dbt
+    entrypoint: ["dbt"]
+    command: ["--version"]

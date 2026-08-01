@@ -1,0 +1,11 @@
+meu_projeto:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: seu-projeto-free-trial
+      dataset: data_eng_lab
+      keyfile: /root/.dbt/service-account.json
+      threads: 4
+      location: US

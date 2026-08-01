@@ -1,0 +1,12 @@
+{
+  "autodetect": false,
+  "schema": {
+    "fields": [
+      { "name": "order_id", "type": "INTEGER", "mode": "REQUIRED" },
+      { "name": "customer_id", "type": "INTEGER", "mode": "REQUIRED" },
+      { "name": "total_amount", "type": "NUMERIC", "mode": "NULLABLE" },
+      { "name": "region", "type": "STRING", "mode": "NULLABLE" },
+      { "name": "updated_at", "type": "TIMESTAMP", "mode": "NULLABLE" }
+    ]
+  }
+}

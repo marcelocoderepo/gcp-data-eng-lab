@@ -1,0 +1,30 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+crash.*.log
+.terraform.lock.hcl
+
+# Credenciais / segredos
+.env
+*-key.json
+service-account*.json
+*.pem
+
+# dbt
+dbt-lab/profiles.yml
+dbt-lab/meu_projeto/target/
+dbt-lab/meu_projeto/logs/
+dbt-lab/meu_projeto/dbt_packages/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store

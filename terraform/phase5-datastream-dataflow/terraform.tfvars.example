@@ -1,0 +1,5 @@
+project_id  = "seu-projeto-free-trial"
+region      = "us-central1"
+dataset_id  = "data_eng_lab"
+db_user     = "postgres"
+# db_password: defina via variável de ambiente TF_VAR_db_password, nunca aqui

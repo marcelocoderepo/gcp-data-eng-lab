@@ -1,0 +1,13 @@
+config {
+  type: "table",
+  description: "Receita total agregada por região, a partir da tabela Iceberg orders (Fase 1)"
+}
+
+SELECT
+  region,
+  COUNT(DISTINCT order_id) AS total_orders,
+  SUM(total_amount) AS total_revenue
+FROM
+  ${ref("data_eng_lab", "orders")}
+GROUP BY
+  region

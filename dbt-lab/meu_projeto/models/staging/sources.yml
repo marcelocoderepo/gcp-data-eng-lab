@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: data_eng_lab
+    database: "{{ target.project }}"
+    schema: data_eng_lab
+    tables:
+      - name: orders
+        description: Tabela Iceberg gerenciada (BigLake) criada na Fase 1

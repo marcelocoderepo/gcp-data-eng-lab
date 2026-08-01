@@ -1,0 +1,15 @@
+config {
+  type: "view",
+  description: "Staging: normaliza a tabela Iceberg orders da Fase 1"
+}
+
+SELECT
+  order_id,
+  customer_id,
+  total_amount,
+  region,
+  updated_at
+FROM
+  ${ref("data_eng_lab", "orders")}
+WHERE
+  total_amount IS NOT NULL

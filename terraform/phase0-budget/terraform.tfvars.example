@@ -1,0 +1,4 @@
+project_id          = "seu-projeto-free-trial"
+billing_account_id  = "XXXXXX-XXXXXX-XXXXXX"
+alert_email         = "voce@example.com"
+budget_amount       = 100

@@ -1,0 +1,4 @@
+project_id         = "seu-projeto-free-trial"
+region             = "us-central1"
+dataset_id         = "data_eng_lab"
+iceberg_table_name = "orders"
